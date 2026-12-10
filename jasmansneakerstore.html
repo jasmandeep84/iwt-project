@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jasman Sneaker Store</title>
+
+  <style>
+    /* ---------- Basic page ---------- */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #f2f2f2;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: gold;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: gold;
+      margin-top: 50px;
+    }
+
+    a {
+      color: gold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: 1px solid #333;
+      margin: 20px 0;
+    }
+
+    /* ---------- Buttons ---------- */
+    .button {
+      display: inline-block;
+      background-color: gold;
+      color: black;
+      padding: 10px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background-color: white;
+      text-decoration: none;
+    }
+
+    /* ---------- Tables ---------- */
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 15px 25px;
+    }
+
+    th {
+      background-color: #222;
+      color: gold;
+    }
+
+    /* ---------- Lists ---------- */
+    ul, ol {
+      display: inline-block;
+      text-align: left;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* ---------- 3 shoes in one line ---------- */
+    .shoe-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .shoe {
+      text-align: center;
+      padding: 15px;
+      background-color: #1b1b1b;
+      border: 1px solid #333;
+      border-radius: 10px;
+    }
+
+    /* big images that grow slightly on hover */
+    .shoe img {
+      width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    .shoe img:hover {
+      transform: scale(1.08);
+    }
+
+    /* top image also grows a little on hover */
+    .hero {
+      transition: transform 0.3s ease;
+    }
+
+    .hero:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Jasman Sneaker Store</h1>
+  <p>
+    <a href="#collection">Collection</a> |
+    <a href="#bestsellers">Best Sellers</a> |
+    <a href="#why">Why Us</a> |
+    <a href="#sizes">Size Guide</a> |
+    <a href="#reviews">Reviews</a> |
+    <a href="#faq">FAQ</a> |
+    <a href="#contact">Contact</a> |
+    <a href="login.html">Login</a>
+  </p>
+  <hr>
+
+  <h2>Walk In Pure Luxury</h2>
+  <p>Designer sneakers from Louis Vuitton, Dior, Gucci and more.</p>
+  <img class="hero" src="dior.jpg" alt="Dior Jordan 1" width="400">
+  <br><br>
+  <a class="button" href="#collection">Shop Now</a>
+
+  <h2 id="collection">Our Collection</h2>
+  <div class="shoe-grid">
+
+    <div class="shoe">
+      <img src="lv1.jpg" alt="LV Trainer">
+      <br>
+      <b>LV Trainer White Black</b><br>
+      Louis Vuitton<br>
+      Rs. 2,27,999<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="dior.jpg" alt="Dior Jordan 1">
+      <br>
+      <b>Air Jordan 1 High OG</b><br>
+      Dior x Jordan<br>
+      Rs. 5,88,938<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="samba.jpg" alt="Adidas Samba">
+      <br>
+      <b>Samba Wales Bonner</b><br>
+      Adidas<br>
+      Rs. 2,40,899<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="lv2.jpg" alt="LV Skate Trainer">
+      <br>
+      <b>Skate Trainer Black</b><br>
+      Louis Vuitton<br>
+      Rs. 9,25,999<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="lv3.jpg" alt="LV Takashi Murakami">
+      <br>
+      <b>LV Trainer Takashi Murakami</b><br>
+      Louis Vuitton<br>
+      Rs. 6,56,399<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="gucci.jpg" alt="Gucci Screener">
+      <br>
+      <b>Men's Screener Sneaker</b><br>
+      Gucci<br>
+      Rs. 1,91,899<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="givenchy.jpg" alt="Givenchy Boots">
+      <br>
+      <b>Leather Biker Ankle Boots</b><br>
+      Givenchy<br>
+      Rs. 65,405<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+  </div>
+  <br>
+
+  <h2 id="bestsellers">Best Sellers</h2>
+  <p>These are the pairs our customers love the most.</p>
+  <div class="shoe-grid">
+
+    <div class="shoe">
+      <img src="dior.jpg" alt="Dior Jordan 1">
+      <br>
+      <b>Air Jordan 1 High OG</b><br>
+      Dior x Jordan<br>
+      Rs. 5,88,938<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="lv2.jpg" alt="LV Skate Trainer">
+      <br>
+      <b>Skate Trainer Black</b><br>
+      Louis Vuitton<br>
+      Rs. 9,25,999<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+    <div class="shoe">
+      <img src="samba.jpg" alt="Adidas Samba">
+      <br>
+      <b>Samba Wales Bonner</b><br>
+      Adidas<br>
+      Rs. 2,40,899<br><br>
+      <a class="button" href="login.html">Buy</a>
+    </div>
+
+  </div>
+  <br>
+
+  <h2>Our Brands</h2>
+  <p>We only stock sneakers from the best designer houses in the world.</p>
+  <ul>
+    <li><b>Louis Vuitton</b> - French luxury, famous for the LV Trainer line.</li>
+    <li><b>Dior</b> - Paris fashion house, now teaming up with Jordan.</li>
+    <li><b>Gucci</b> - Italian style with bold designs.</li>
+    <li><b>Adidas</b> - Classic sneakers with designer collaborations.</li>
+    <li><b>Givenchy</b> - Dark, edgy and stylish footwear.</li>
+  </ul>
+
+  <h2 id="why">Why Choose Us</h2>
+  <table>
+    <tr>
+      <td>
+        <b>100% Authentic</b><br>
+        Every pair is checked before it ships.
+      </td>
+      <td>
+        <b>Fast Delivery</b><br>
+        Delivery all over India in 3 to 5 days.
+      </td>
+      <td>
+        <b>Easy Returns</b><br>
+        7 day return if the size does not fit.
+      </td>
+      <td>
+        <b>Secure Payment</b><br>
+        Your payment details stay safe with us.
+      </td>
+    </tr>
+  </table>
+  <br>
+
+  <h2 id="sizes">Size Guide</h2>
+  <table>
+    <tr><th>UK</th><th>US</th><th>EU</th></tr>
+    <tr><td>6</td><td>7</td><td>40</td></tr>
+    <tr><td>7</td><td>8</td><td>41</td></tr>
+    <tr><td>8</td><td>9</td><td>42</td></tr>
+    <tr><td>9</td><td>10</td><td>43</td></tr>
+    <tr><td>10</td><td>11</td><td>44</td></tr>
+  </table>
+  <p>Tip: If you are between two sizes, pick the bigger one.</p>
+
+  <h2>How To Order</h2>
+  <ol>
+    <li>Pick your favourite pair from the collection.</li>
+    <li>Click the Buy button and login.</li>
+    <li>Choose your size and enter your address.</li>
+    <li>Pay and wait for your sneakers at your door.</li>
+  </ol>
+
+  <h2 id="reviews">Customer Reviews</h2>
+  <table>
+    <tr>
+      <td>
+        <b>Aman S.</b><br>
+        Bought: Dior x Jordan<br>
+        "Best pair I have ever owned. Looks amazing!"
+      </td>
+      <td>
+        <b>Harpreet K.</b><br>
+        Bought: LV Trainer<br>
+        "Fast delivery and perfect packing."
+      </td>
+      <td>
+        <b>Rohan M.</b><br>
+        Bought: Gucci Screener<br>
+        "Very comfortable and the quality is great."
+      </td>
+    </tr>
+  </table>
+  <br>
+
+  <h2 id="faq">FAQ</h2>
+  <p><b>Are the sneakers original?</b><br>
+  Yes, every pair is 100% authentic.</p>
+  <p><b>How long does delivery take?</b><br>
+  Usually 3 to 5 days.</p>
+  <p><b>Can I return my sneakers?</b><br>
+  Yes, within 7 days if they are unworn and in the box.</p>
+  <p><b>Do you ship outside India?</b><br>
+  Not yet, but we are working on it.</p>
+
+  <h2 id="contact">Contact Us</h2>
+  <p>Email: support@jasmansneakers.com</p>
+  <p>Phone: +91 98765 43210</p>
+  <p>Location: Rajpura, Punjab</p>
+  <p>Open: Monday to Saturday, 10 AM - 8 PM</p>
+
+  <hr>
+  <p>&copy; 2026 Jasman Sneaker Store</p>
+
+</body>
+</html>
