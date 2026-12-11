@@ -4,105 +4,106 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jasman Sneaker Store</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    /* ---------- Colour theme (change colours here) ---------- */
+    /* ---------- Colour theme ---------- */
     :root {
-      --bg: #14102b;
-      --card: #211a43;
-      --line: #3a3068;
-      --text: #f4f1ff;
-      --accent: #ff6b4a;
-      --accent2: #ffd166;
+      --bg: #fbf8f3;
+      --card: #ffffff;
+      --soft: #f2e9dc;
+      --line: #e6dac6;
+      --text: #2f2923;
+      --gold: #b8944d;
+      --gold-light: #e6cf9a;
+      --gold-dark: #7d6128;
     }
 
     html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 
     body {
-      font-family: Manrope, Arial, sans-serif;
+      font-family: Jost, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       text-align: center;
-      line-height: 1.6;
+      line-height: 1.7;
       margin: 0;
     }
 
-    h1, h2 { font-family: Syne, Arial, sans-serif; }
-    h2 { font-size: 32px; margin: 70px 20px 20px; }
+    h1, h2 { font-family: 'Cormorant Garamond', Georgia, serif; }
+    h2 { font-size: 40px; margin: 80px 20px 20px; }
     h2::after {
       content: "";
       display: block;
-      width: 60px;
-      height: 5px;
-      margin: 8px auto 0;
-      border-radius: 5px;
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      width: 80px;
+      height: 2px;
+      margin: 6px auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
     }
 
-    a { color: var(--accent2); text-decoration: none; }
+    a { color: var(--gold-dark); text-decoration: none; }
 
     /* ---------- Sticky menu ---------- */
     nav {
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(20, 16, 43, 0.95);
+      background: rgba(251, 248, 243, 0.95);
       border-bottom: 1px solid var(--line);
-      padding: 12px;
+      padding: 14px;
     }
 
     nav a {
       display: inline-block;
       color: var(--text);
-      padding: 6px 14px;
-      border-radius: 30px;
+      padding: 4px 12px;
+      border-bottom: 2px solid transparent;
       transition: 0.3s;
     }
 
-    nav a:hover { background: var(--accent); color: var(--bg); }
+    nav a:hover { color: var(--gold-dark); border-color: var(--gold); }
 
     /* ---------- Top banner ---------- */
     header {
       padding: 50px 20px;
-      background: radial-gradient(circle at 50% 70%, #5b3a9e, var(--bg) 65%);
+      background: radial-gradient(circle at 50% 65%, #ead9b8, var(--bg) 65%);
     }
 
     h1 {
-      font-size: clamp(34px, 7vw, 68px);
+      font-size: clamp(40px, 8vw, 80px);
       line-height: 1.1;
       margin: 0 0 10px;
-      color: var(--accent2);
     }
 
     .hero {
+      display: block;
       width: 420px;
       max-width: 90%;
+      margin: 30px auto;
       background: white;
-      border-radius: 24px;
-      margin: 25px auto;
-      display: block;
-      animation: float 3s ease-in-out infinite;
+      border-radius: 200px 200px 16px 16px;
+      box-shadow: 0 20px 40px rgba(125, 97, 40, 0.2);
+      animation: float 4s ease-in-out infinite;
     }
 
     @keyframes float {
-      50% { transform: translateY(-14px) rotate(-2deg); }
+      50% { transform: translateY(-14px); }
     }
 
     /* ---------- Buttons ---------- */
     .button {
       display: inline-block;
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
-      color: var(--bg);
-      padding: 11px 32px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--text);
+      padding: 10px 36px;
       border-radius: 30px;
-      font-weight: 800;
+      font-weight: 600;
       transition: 0.3s;
     }
 
     .button:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 20px rgba(255, 107, 74, 0.5);
+      box-shadow: 0 8px 20px rgba(184, 148, 77, 0.45);
     }
 
     /* ---------- Shoe cards ---------- */
@@ -117,24 +118,19 @@
 
     .shoe, .box {
       background: var(--card);
-      border: 2px solid var(--line);
-      border-radius: 20px;
-      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
       transition: 0.3s;
     }
 
     .shoe:hover, .box:hover {
       transform: translateY(-8px);
-      border-color: var(--accent);
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+      border-color: var(--gold);
+      box-shadow: 0 18px 35px rgba(125, 97, 40, 0.18);
     }
 
-    .photo {
-      background: white;
-      border-radius: 14px;
-      overflow: hidden;
-      margin-bottom: 12px;
-    }
+    .photo { overflow: hidden; margin-bottom: 12px; background: white; }
 
     .photo img {
       display: block;
@@ -148,10 +144,10 @@
 
     .price {
       display: block;
-      font-size: 22px;
-      font-weight: 800;
-      color: var(--accent2);
-      margin: 8px 0 12px;
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--gold-dark);
+      margin: 6px 0 12px;
     }
 
     /* ---------- Info boxes ---------- */
@@ -174,40 +170,36 @@
     }
 
     th, td { border: 1px solid var(--line); padding: 12px; }
-    th { background: var(--accent); color: var(--bg); }
-    tr:hover td { background: var(--line); }
+    th { background: var(--soft); color: var(--gold-dark); }
+    tr:hover td { background: var(--soft); }
 
     ul, ol { display: inline-block; text-align: left; margin: 0 20px; }
     li { margin-bottom: 10px; }
-    li::marker { color: var(--accent); font-weight: 800; }
+    li::marker { color: var(--gold); }
 
-    /* ---------- FAQ (click to open) ---------- */
+    /* ---------- FAQ ---------- */
     details {
       max-width: 600px;
       margin: 0 auto 12px;
       background: var(--card);
-      border: 2px solid var(--line);
-      border-radius: 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
       padding: 14px 20px;
       text-align: left;
     }
 
-    details[open] { border-color: var(--accent2); }
-    summary { cursor: pointer; font-weight: 800; }
+    details[open] { border-color: var(--gold); }
+    summary { cursor: pointer; font-weight: 600; }
 
     footer {
-      margin-top: 60px;
-      padding: 20px;
-      border-top: 1px solid var(--line);
+      margin-top: 70px;
+      padding: 25px;
+      background: var(--soft);
     }
 
     /* ---------- Tablet and mobile ---------- */
     @media (max-width: 850px) { .shoe-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 550px) { .shoe-grid { grid-template-columns: 1fr; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; transition: none !important; }
-    }
   </style>
 </head>
 <body>
@@ -225,7 +217,7 @@
 
   <header>
     <h1>Jasman Sneaker Store</h1>
-    <p><b>Walk in pure luxury.</b><br>Designer sneakers from Louis Vuitton, Dior, Gucci and more.</p>
+    <p>Walk in pure luxury.<br>Designer sneakers from Louis Vuitton, Dior, Gucci and more.</p>
     <img class="hero" src="dior.jpg" alt="Dior Jordan 1">
     <a class="button" href="#collection">Shop Now</a>
   </header>
@@ -311,10 +303,10 @@
 
   <h2 id="why">Why Choose Us</h2>
   <div class="row">
-    <div class="box"><b>✅ 100% Authentic</b><br>Every pair is checked before it ships.</div>
-    <div class="box"><b>🚚 Fast Delivery</b><br>Delivery all over India in 3 to 5 days.</div>
-    <div class="box"><b>🔁 Easy Returns</b><br>7 day return if the size does not fit.</div>
-    <div class="box"><b>🔒 Secure Payment</b><br>Your payment details stay safe with us.</div>
+    <div class="box"><b>100% Authentic</b><br>Every pair is checked before it ships.</div>
+    <div class="box"><b>Fast Delivery</b><br>Delivery all over India in 3 to 5 days.</div>
+    <div class="box"><b>Easy Returns</b><br>7 day return if the size does not fit.</div>
+    <div class="box"><b>Secure Payment</b><br>Your payment details stay safe with us.</div>
   </div>
 
   <h2 id="sizes">Size Guide</h2>
@@ -338,9 +330,9 @@
 
   <h2 id="reviews">Customer Reviews</h2>
   <div class="row">
-    <div class="box">⭐⭐⭐⭐⭐<br>"Best pair I have ever owned. Looks amazing!"<br><b>Aman S.</b> · Dior x Jordan</div>
-    <div class="box">⭐⭐⭐⭐⭐<br>"Fast delivery and perfect packing."<br><b>Harpreet K.</b> · LV Trainer</div>
-    <div class="box">⭐⭐⭐⭐⭐<br>"Very comfortable and the quality is great."<br><b>Rohan M.</b> · Gucci Screener</div>
+    <div class="box">"Best pair I have ever owned. Looks amazing!"<br><b>Aman S.</b>, Dior x Jordan</div>
+    <div class="box">"Fast delivery and perfect packing."<br><b>Harpreet K.</b>, LV Trainer</div>
+    <div class="box">"Very comfortable and the quality is great."<br><b>Rohan M.</b>, Gucci Screener</div>
   </div>
 
   <h2 id="faq">FAQ</h2>
