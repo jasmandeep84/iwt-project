@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrected Layout</title>
+    <style>
+        
+        * 
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fbf8f8;
+        }
+
+        .container {
+            width: 800px;
+            height: 500px;
+            display: flex;
+            background: #e0e0e0;
+            
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Left Side (Red Box containing 1, 1a, 1b) */
+        .left-column {
+            flex: 1;
+            background-color: #d9534f; /* Red */
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 15px;
+        }
+
+        .section-1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .sub-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 10px;
+        }
+
+        .section-1a {
+            flex: 1;
+            background-color: #8fa342; /* Olive Green */
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        .section-1b {
+            flex: 1;
+            background-color: #337ab7; /* Blue */
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        /* Right Side (Green Box 2) */
+        .section-2 {
+            flex: 1;
+            background-color: #8fa342; /* Olive Green */
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        .section-3 {
+            flex: 1;
+            background-color: #5913c9; /* Olive Green */
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Left Column -->
+        <div class="left-column">
+            <div class="section-1">1</div>
+            <div class="sub-container">
+                <div class="section-1a">1a</div>
+                <div class="section-1b">1b</div>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="section-2">2</div>
+
+        <div class="section-3">3</div>
+    </div>
+
+</body>
+</html>

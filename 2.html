@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enhanced Student Registration</title>
+</head>
+<body>
+    <h1>Student Registration Form (with Validation)</h1>
+    <form action="/submit-form" method="post">
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="fname" required minlength="3" maxlength="20"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="17" max="30" required><br><br>
+
+        <label for="username">Username (letters & numbers only):</label><br>
+        <input type="text" id="username" name="username" pattern="[A-Za-z0-9]+" required><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 1: Client-Server Architecture & HTTP</title>
+</head>
+<body>
+    <header>
+        <h1>Experiment 1: Understanding Client-Server Architecture & HTTP</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>How the Architecture Works</h2>
+            <p>
+                When you load this file via a local server (e.g., Live Server, Apache, or Node.js), 
+                your web browser acts as the <strong>Client</strong> sending an HTTP <code>GET</code> request. 
+                The web server receives the request, locates the resource, and returns an HTTP response containing 
+                a status code (e.g., <code>200 OK</code>) along with this HTML payload.
+            </p>
+        </section>
+
+        <section>
+            <h2>Steps to Observe HTTP Traffic</h2>
+            <ol>
+                <li>Open this page in Google Chrome or any modern browser.</li>
+                <li>Press <strong>F12</strong> (or <code>Ctrl + Shift + I</code> / <code>Cmd + Option + I</code>) to open <strong>Developer Tools</strong>.</li>
+                <li>Navigate to the <strong>Network</strong> tab.</li>
+                <li>Press <strong>F5</strong> to reload the webpage.</li>
+                <li>Click on the document name in the list to view the <strong>Request URL</strong>, <strong>Request Method</strong>, <strong>Status Code</strong>, and <strong>Headers</strong>.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Web Technologies Lab - B.Tech CSE</p>
+    </footer>
+</body>
+</html>

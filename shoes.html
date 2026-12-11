@@ -1,0 +1,338 @@
+/* ---------- GENERAL ---------- */
+body {
+  margin: 0;
+  background-color: #faf8f4;
+  color: #222222;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  font-size: 36px;
+  margin: 0 0 30px 0;
+}
+
+section {
+  padding: 60px 30px;
+}
+
+.sand {
+  background-color: #efe8dc;
+}
+
+/* ---------- BUTTONS WITH MONOGRAM PATTERNS ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  margin: 5px;
+  border: 2px solid #b08d57;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  text-shadow: 1px 1px 4px black, 0 0 6px black;
+  transition: 0.3s;
+}
+
+.lv {
+  background-image: url("lv-pattern.png");
+  background-size: 40px 40px;
+}
+
+.dior {
+  background-image: url("dior-pattern.png");
+  background-size: 72px 36px;
+}
+
+.btn:hover {
+  border-color: black;
+  opacity: 0.8;
+  transform: translateY(-3px);
+}
+
+/* ---------- MENU BAR ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: white;
+  border-bottom: 2px solid #b08d57;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  letter-spacing: 3px;
+  color: #222222;
+  text-decoration: none;
+}
+
+.logo span {
+  font-size: 12px;
+  color: #b08d57;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li a {
+  color: #222222;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.navbar li a:hover {
+  color: #b08d57;
+}
+
+.navbar li a.btn {
+  color: white;
+}
+
+/* ---------- HERO BANNER ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  background-color: #efe8dc;
+  padding: 60px 40px;
+}
+
+.hero-text {
+  width: 420px;
+  text-align: left;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+  margin: 0 0 15px 0;
+  color: #6b4a2b;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-img img {
+  width: 480px;
+  border: 8px solid white;
+  box-shadow: 0 10px 25px gray;
+  transition: 0.4s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- BRAND BOXES ---------- */
+.brands {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand {
+  width: 220px;
+  padding: 60px 10px;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  text-shadow: 1px 1px 5px black, 0 0 8px black;
+  transition: 0.3s;
+}
+
+.brand:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px gray;
+}
+
+.lvbox    { background-image: url("lv-pattern.png"); }
+.diorbox  { background-image: url("dior-pattern.png"); }
+.guccibox { background-color: #1f4d3a; border-bottom: 8px solid #b3261e; }
+.adidasbox{ background-color: #222222; }
+
+/* ---------- PRODUCT CARDS ---------- */
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  width: 260px;
+  padding: 12px 12px 20px 12px;
+  background-color: white;
+  border: 1px solid #e3dccf;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #b08d57;
+  box-shadow: 0 0 15px #b08d57;
+  transform: translateY(-6px);
+}
+
+.imgbox {
+  overflow: hidden;
+}
+
+.imgbox img {
+  width: 100%;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card h3 {
+  margin: 15px 0 5px 0;
+}
+
+.price {
+  color: #b08d57;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* ---------- FEATURED BANNER ---------- */
+.featured {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  background-color: #6b4a2b;
+  color: white;
+}
+
+.featured img {
+  width: 420px;
+  border: 8px solid white;
+}
+
+.featured-text {
+  width: 380px;
+  text-align: left;
+}
+
+/* ---------- SIZE TABLE ---------- */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #b08d57;
+  padding: 12px 40px;
+}
+
+th {
+  background-color: #b08d57;
+  color: white;
+}
+
+tr:hover td {
+  background-color: #efe8dc;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: #222222;
+  color: white;
+  padding: 30px;
+}
+
+footer a {
+  color: #d8b878;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- LOGIN PAGE ---------- */
+.login-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("lv-pattern.png");
+  color: white;
+  text-shadow: 1px 1px 5px black;
+}
+
+.login-left img {
+  width: 80%;
+  border: 8px solid white;
+}
+
+.login-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-right form {
+  width: 320px;
+  text-align: left;
+}
+
+.login-right input[type="email"],
+.login-right input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 18px 0;
+  border: 1px solid #cccccc;
+  box-sizing: border-box;
+}
+
+.login-right input:focus {
+  border: 2px solid #b08d57;
+  outline: none;
+}
+
+.login-right button {
+  width: 100%;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ---------- SMALL SCREENS (mobile) ---------- */
+@media (max-width: 800px) {
+  .navbar, .hero, .featured, .login-page {
+    flex-direction: column;
+  }
+  .hero-text, .featured-text, .hero-img img, .featured img {
+    width: 100%;
+  }
+  .login-left {
+    padding: 30px 0;
+  }
+}
